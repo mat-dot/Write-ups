@@ -4,14 +4,18 @@ Here is the complete walkthrough of the machine Dav from tryhackme. You can acce
 
 Description: boot2root machine for FIT and bsides guatemala CTF
 
-I started running a simple nmap scan: `nmap 10.65.140.160`
+I started running a simple nmap scan: 
 
-with that i find just one port open:                                        
-`PORT   STATE SERVICE`                                                                                                                            
-`80/tcp open  http`
+    nmap 10.65.140.160
+
+with that i found just one port open:                                        
+
+    PORT   STATE SERVICE                                                                                                                          
+    80/tcp open  http
 
 accessing the ip via firefox i see an apache default page and i run ffuf for directory fuzzing.                                              
-`ffuf -u http://10.65.140.160//FUZZ -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt `
+
+    ffuf -u http://10.65.140.160//FUZZ -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt 
 
 <img width="1026" height="44" alt="image" src="https://github.com/user-attachments/assets/bbfdfe7a-4249-46d4-8f85-01f068cc8dce" />
 
