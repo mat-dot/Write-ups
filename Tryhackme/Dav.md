@@ -1,6 +1,6 @@
 ## Dav Write-up
 
-Here is the complete walkthrough of the machine Dav from tryhackme. You can access it here: https://tryhackme.com/room/bsidesgtdav
+Here is the complete walkthrough of the machine Dav from tryhackme. You can access the challenge here: https://tryhackme.com/room/bsidesgtdav
 
 Description: boot2root machine for FIT and bsides guatemala CTF
 
