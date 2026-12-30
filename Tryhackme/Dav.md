@@ -32,8 +32,7 @@ Uploading a backdoor using curl i could have access to the system:
 
 <img width="937" height="185" alt="image" src="https://github.com/user-attachments/assets/163f3e05-1937-47a7-a92e-6baef5a7bc3f" />
 
-then i upload a web shell,
-established a listener using `nc -lvnp 4444` and uploaded the shell pointing to my ip and port
+I established a listener using `nc -lvnp 4444` and uploaded the shell pointing to my ip and port
 
 <img width="751" height="191" alt="image" src="https://github.com/user-attachments/assets/64927995-67d4-41bb-9637-8eb14d803cb5" />
 
